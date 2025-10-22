@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme{
+  --color-orange: #eb7600;
+  --font-body:  "Jolly Lodger", system-ui;
+  --font-heading:  "Henny Penny", system-ui;
+}
+
+@layer base{
+  body{
+    @apply bg-black text-white font-body font-normal text-xl overflow-x-hidden;
+  }
+}
+
+@layer components{
+  .container{
+  @apply w-full max-w-[1600px] m-auto px-12;
+  }
+  .custom_btn{
+    @apply text-orange px-5 py-2 border-2 bg-transparent border-orange rounded-full font-semibold hover:bg-orange hover:text-white transition;
+  }
+}
